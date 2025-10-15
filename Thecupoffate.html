@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cup of Destiny — Themed Coffee & Tarot Experience</title>
+  <style>
+    /* Base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #0a050a; /* Very dark background */
+      color: #f5e9d9;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header {
+      text-align: center;
+      padding: 80px 20px 60px;
+      background: linear-gradient(rgba(10, 5, 10, 0.9), rgba(10, 5, 10, 0.95)), url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #8a1c3d; /* Deep burgundy */
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    section {
+      padding: 60px 0;
+    }
+    h2 {
+      color: #b33c5f; /* Lighter burgundy */
+      margin-bottom: 30px;
+      font-size: 2rem;
+      border-bottom: 2px solid #8a1c3d;
+      padding-bottom: 10px;
+    }
+    .menu-grid, .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .menu-category, .service-card {
+      background: #1a0f1a;
+      padding: 25px;
+      border-radius: 10px;
+      border-left: 4px solid #8a1c3d;
+    }
+    .menu-item, .service-item {
+      margin-bottom: 15px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .menu-item span.price, .service-item span.price {
+      color: #b33c5f;
+      font-weight: bold;
+    }
+    .contact-info {
+      background: #1a0f1a;
+      padding: 40px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .social-links {
+      margin-top: 20px;
+    }
+    .social-links a {
+      display: inline-block;
+      margin: 0 12px;
+      color: #b33c5f;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 1.1rem;
+    }
+    .disclaimer {
+      font-size: 0.9em;
+      color: #aaa;
+      font-style: italic;
+      margin-top: 20px;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      color: #777;
+      font-size: 0.9rem;
+      background: #080408;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      header p { font-size: 1rem; }
+      h2 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>Cup of Destiny</h1>
+      <p>A mystical coffee experience where craft beverages meet Tarot-inspired reflection — all in a cozy, enchanting atmosphere.</p>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="container">
+    <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">
+      "Cup of Destiny" is not a fortune-telling office, but a themed café designed for inspiration, light self-reflection, and meaningful connection.  
+      All services are provided solely for entertainment purposes.
+    </p>
+    <div class="disclaimer">
+     ⚠️ All Tarot services are for entertainment only and do not constitute medical, psychological, or advisory assistance.
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="container">
+    <h2>Menu</h2>
+    <div class="menu-grid">
+      <!-- Drinks -->
+      <div class="menu-category">
+        <h3>Drinks</h3>
+        <div class="menu-item"><span>Espresso</span> <span class="price">175 ₽</span></div>
+        <div class="menu-item"><span>Latte</span> <span class="price">350 ₽</span></div>
+        <div class="menu-item"><span>Cappuccino</span> <span class="price">350 ₽</span></div>
+        <div class="menu-item"><span>Raf</span> <span class="price">300 ₽</span></div>
+        <div class="menu-item"><span>Empress Coffee (signature)</span> <span class="price">300 ₽</span></div>
+        <div class="menu-item"><span>Tea of Justice (herbal blend)</span> <span class="price">250 ₽</span></div>
+        <div class="menu-item"><span>Fresh Juice</span> <span class="price">300 ₽</span></div>
+        <div class="menu-item"><span>Smoothie</span> <span class="price">250 ₽</span></div>
+      </div>
+
+      <!-- Desserts & Food -->
+      <div class="menu-category">
+        <h3>Desserts & Light Bites</h3>
+        <div class="menu-item"><span>Tartlets</span> <span class="price">250 ₽</span></div>
+        <div class="menu-item"><span>Portioned Cake</span> <span class="price">300 ₽</span></div>
+        <div class="menu-item"><span>Muffins</span> <span class="price">170 ₽</span></div>
+        <div class="menu-item"><span>Croissants</span> <span class="price">200 ₽</span></div>
+        <div class="menu-item"><span>Bruschetta</span> <span class="price">300 ₽</span></div>
+        <div class="menu-item"><span>Sandwiches</span> <span class="price">200 ₽</span></div>
+        <div class="menu-item"><span>Light Breakfast Set</span> <span class="price">350 ₽</span></div>
+        <div class="menu-item"><span>Seasonal Vegan Dessert</span> <span class="price">300 ₽</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="container">
+    <h2>Experiences & Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Tarot Sessions</h3>
+        <p class="service-item">30-minute "Card of the Day for Inspiration" <span class="price">1,200 ₽</span></p>
+        <p class="service-item">60-minute Symbolic Layout <span class="price">2,000 ₽</span></p>
+        <p>Entertaining, meditative readings focused on reflection — not prediction.</p>
+      </div>
+      <div class="service-card">
+        <h3>Workshops & Events</h3>
+        <p class="service-item">Tarot for Beginners (weekly) <span class="price">1,000 ₽</span></p>
+        <p class="service-item">"Night of the Moon" Theme Evening <span class="price">700 ₽</span></p>
+        <p>Learn card meanings, practice intuition, and enjoy themed drinks in a cozy group setting.</p>
+      </div>
+      <div class="service-card">
+        <h3>Gift & Online Options</h3>
+        <p>• Gift certificates available</p>
+        <p>• "Moon & Coffee" monthly subscription: 4 sessions + 8 drinks + merch discount → <strong>4,500 ₽/month</strong></p>
+        <p>• Online Zoom sessions (coming soon)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="container">
+    <h2>Visit Us</h2>
+    <div class="contact-info">
+      <p><strong>📍 Address:</strong> Rostov-on-Don, city center (exact address TBA)</p>
+      <p><strong>🕒 Hours:</strong> Mon–Fri: 9:00–21:00 | Sat–Sun: 10:00–22:00</p>
+      <p><strong>📞 Phone:</strong> +7 (999) 123-45-67</p>
+      <div class="social-links">
+        <a href="https://vk.com/cup_of_destiny_rostov" target="_blank">VK</a>
+        <a href="https://t.me/cup_of_destiny" target="_blank">Telegram</a>
+        <a href="https://2gis.ru" target="_blank">2GIS</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Cup of Destiny. All rights reserved.</p>
+      <p>Themed café • Rostov-on-Don • Russia</p>
+    </div>
+  </footer>
+
+</body>
+</html>
